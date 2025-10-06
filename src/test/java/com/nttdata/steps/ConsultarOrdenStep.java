@@ -1,11 +1,6 @@
 package com.nttdata.steps;
 
-import com.google.gson.JsonObject;
-import com.nttdata.model.Mascota;
-import io.restassured.path.json.JsonPath;
 import io.restassured.response.Response;
-import net.serenitybdd.rest.SerenityRest;
-import net.thucydides.core.annotations.Step;
 
 import static net.serenitybdd.rest.SerenityRest.*;
 import static org.hamcrest.CoreMatchers.*;
